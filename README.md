@@ -1,8 +1,3 @@
-
-<p align="right">
-  <b>Español</b> | <a href="./README.en.md">English</a>
-</p>
-
 <h1 align="center">¡Hola! Soy Sebastian Espinoza 👋</h1>
 
 <h3 align="center">
